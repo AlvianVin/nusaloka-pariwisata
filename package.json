@@ -17,11 +17,5 @@
     "dev:client": "npm run dev --prefix client",
     "db:init": "npm run db:init --prefix server",
     "build:client": "npm run build --prefix client"
-  },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "pg": "^8.13.3"
   }
 }
