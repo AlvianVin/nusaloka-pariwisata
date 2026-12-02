@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 75% 35%, rgba(20, 184, 166, 0.22), transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(234, 88, 12, 0.14), transparent 50%),
+    linear-gradient(135deg, #042b2e 0%, #084243 45%, #0b5b57 100%);
+}
